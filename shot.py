@@ -1,5 +1,5 @@
 from constants import *
-from player import *
+from circleshape import *
 
 class Shot(CircleShape):
     def __init__(self, x, y):
